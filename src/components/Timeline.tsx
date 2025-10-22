@@ -10,56 +10,56 @@ function Timeline() {
   return (
     <div id="history">
       <div className="items-container">
-        <h1>Career History</h1>
+        <h1>História da Carreira</h1>
         <VerticalTimeline>
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
             contentStyle={{ background: 'white', color: 'rgb(39, 40, 34)' }}
             contentArrowStyle={{ borderRight: '7px solid  white' }}
-            date="2022 - present"
+            date="2023"
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Technology Consultant</h3>
-            <h4 className="vertical-timeline-element-subtitle">Dallas, TX</h4>
+            <h3 className="vertical-timeline-element-title">Início da Jornada em Tecnologia</h3>
+            <h4 className="vertical-timeline-element-subtitle">Fortaleza, CE</h4>
             <p>
-              Full-stack Web Development, GenAI/LLM, Project Management, Business Development
+              Comecei meus estudos na área de tecnologia e criei meu canal no YouTube, onde compartilho conteúdos e experiências relacionadas a programação e desenvolvimento.
             </p>
           </VerticalTimelineElement>
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
-            date="2020 - 2022"
+            date="2023 – 2025"
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Full Stack Engineer</h3>
-            <h4 className="vertical-timeline-element-subtitle">Laie, HI</h4>
+            <h3 className="vertical-timeline-element-title">Formação em Análise e Desenvolvimento de Sistemas</h3>
+            <h4 className="vertical-timeline-element-subtitle">Fortaleza, CE</h4>
             <p>
-              Frontend Development, Backend Development, User Experience, Team Leading
+              Graduação em Análise e Desenvolvimento de Sistemas pela Unifametro. Durante o curso, desenvolvi projetos práticos envolvendo front-end, lógica de programação e fundamentos de banco de dados
             </p>
           </VerticalTimelineElement>
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
-            date="2021 - 2021"
+            date="2025 – Presente"
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Staff Engineer Intern</h3>
-            <h4 className="vertical-timeline-element-subtitle">Laie, HI</h4>
+            <h3 className="vertical-timeline-element-title">Pós-graduação em Full Stack e DevOps</h3>
+            <h4 className="vertical-timeline-element-subtitle">Fortaleza, CE</h4>
             <p>
-              Full-stack Development, API Development, User Experience
+              Atualmente cursando pós-graduação em Full Stack e DevOps pela Unifametro, com foco em práticas modernas de desenvolvimento, automação e infraestrutura como código
             </p>
           </VerticalTimelineElement>
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
-            date="2020 - 2020"
+            date="2023 – Presente"
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
-            <h3 className="vertical-timeline-element-title">Data Analyst Intern</h3>
-            <h4 className="vertical-timeline-element-subtitle">Tokyo, Japan</h4>
+            <h3 className="vertical-timeline-element-title">Criador de Conteúdo no YouTube</h3>
+            <h4 className="vertical-timeline-element-subtitle">Fortaleza, CE</h4>
             <p>
-              Automation, Data Governance, Statistical Analysis
+              Produzo vídeos e tutoriais sobre programação e tecnologia, compartilhando conhecimento e incentivando outros desenvolvedores a aprender e evoluir na área.
             </p>
           </VerticalTimelineElement>
         </VerticalTimeline>
