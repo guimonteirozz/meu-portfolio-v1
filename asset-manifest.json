@@ -1,18 +1,18 @@
 {
   "files": {
-    "main.css": "/static/css/main.e03cf415.css",
-    "main.js": "/static/js/main.260b9c18.js",
-    "static/js/453.c980083f.chunk.js": "/static/js/453.c980083f.chunk.js",
-    "static/media/bg-light.png": "/static/media/bg-light.bac0efb485244a522981.png",
-    "static/media/bg-dark.png": "/static/media/bg-dark.f420c6b8458af72de935.png",
-    "static/media/foto-perfil.png": "/static/media/foto-perfil.e0edfb4bffd2ac019c4c.png",
-    "index.html": "/index.html",
-    "main.e03cf415.css.map": "/static/css/main.e03cf415.css.map",
-    "main.260b9c18.js.map": "/static/js/main.260b9c18.js.map",
-    "453.c980083f.chunk.js.map": "/static/js/453.c980083f.chunk.js.map"
+    "main.css": "/meu-portfolio-v1/static/css/main.5aae921d.css",
+    "main.js": "/meu-portfolio-v1/static/js/main.b1fa334a.js",
+    "static/js/453.c980083f.chunk.js": "/meu-portfolio-v1/static/js/453.c980083f.chunk.js",
+    "static/media/bg-light.png": "/meu-portfolio-v1/static/media/bg-light.bac0efb485244a522981.png",
+    "static/media/bg-dark.png": "/meu-portfolio-v1/static/media/bg-dark.f420c6b8458af72de935.png",
+    "static/media/foto-perfil.png": "/meu-portfolio-v1/static/media/foto-perfil.e0edfb4bffd2ac019c4c.png",
+    "index.html": "/meu-portfolio-v1/index.html",
+    "main.5aae921d.css.map": "/meu-portfolio-v1/static/css/main.5aae921d.css.map",
+    "main.b1fa334a.js.map": "/meu-portfolio-v1/static/js/main.b1fa334a.js.map",
+    "453.c980083f.chunk.js.map": "/meu-portfolio-v1/static/js/453.c980083f.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.e03cf415.css",
-    "static/js/main.260b9c18.js"
+    "static/css/main.5aae921d.css",
+    "static/js/main.b1fa334a.js"
   ]
 }
